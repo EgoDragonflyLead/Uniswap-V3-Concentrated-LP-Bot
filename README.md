@@ -30,4 +30,4 @@ To get started with the bot, download the latest stable version and access relea
 1. Navigate to the [Releases](../../releases) section.
 2. Download the latest archive for your operating system.
 3. Extract the files, configure your environment variables (RPC URL, private key, pool parameters), and apply your trial license key.
-                             
+                              
